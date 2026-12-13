@@ -138,7 +138,7 @@ const observer = new IntersectionObserver((entries) => {
 }, observerOptions);
 
 // Observe all cards and sections for animation
-document.querySelectorAll('.skill-card, .project-card, .stat-item').forEach(el => {
+document.querySelectorAll('.skill-card, .project-card, .stat-item, .experience-card, .education-card, .contact-item').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
@@ -164,7 +164,7 @@ if (profilePhoto) {
         this.style.display = 'none';
         this.parentElement.innerHTML = `
             <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--bg-secondary); border-radius: 50%;">
-                <span style="font-size: 8rem; color: var(--accent-primary); text-shadow: var(--glow-green);">SF</span>
+                <span style="font-size: 7rem; color: var(--accent-primary); text-shadow: var(--glow-green);">SFS</span>
             </div>
         `;
     });
@@ -173,6 +173,6 @@ if (profilePhoto) {
 // ========================================
 // Console Welcome Message
 // ========================================
-console.log('%c Welcome to Salman Faras Portfolio! ', 'background: linear-gradient(135deg, #00ff88, #00d4ff); color: #0a0a0f; font-size: 16px; padding: 10px; border-radius: 5px; font-weight: bold;');
+console.log('%c Welcome to Salman Faras S Portfolio! ', 'background: linear-gradient(135deg, #00ff88, #00d4ff); color: #0a0a0f; font-size: 16px; padding: 10px; border-radius: 5px; font-weight: bold;');
 console.log('%c Built with HTML, CSS & JavaScript ', 'color: #00ff88; font-size: 12px;');
 console.log('%c Neon Cyber Theme Activated ', 'color: #ff0080; font-size: 12px;');
